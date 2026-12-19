@@ -1,0 +1,6 @@
+{
+  "name": "Trove — P2P Marketplace",
+  "description": "A modern peer-to-peer e-commerce marketplace frontend demonstration for discovering items, chatting privately, negotiating prices, and arranging direct transactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
